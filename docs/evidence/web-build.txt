@@ -1,0 +1,6 @@
+2026-11-12 Romanian UI update
+npm run build: PASS (Next.js 16.4.6, static export)
+npm run typecheck: PASS
+npm test: 7 passed, 0 failed
+Production Vercel build: READY; see deployment.json
+Visual browser tests: not available

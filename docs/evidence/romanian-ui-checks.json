@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-12",
+  "language": "ro",
+  "build": "PASS",
+  "typecheck": "PASS",
+  "frontendTests": {
+    "passed": 7,
+    "failed": 0
+  },
+  "renderedHtml": {
+    "langRo": true,
+    "oldEnglishUiAbsent": true,
+    "RomanianExplanationsPresent": true,
+    "themeControlsAccessibleLabels": true,
+    "bundledFontFiles": 6
+  },
+  "browserSmoke": "Not run: no browser providers and native pipe unavailable",
+  "figmaCommunity": "Not visually inspected: web access blocked and Firecrawl requires authentication"
+}

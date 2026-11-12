@@ -1,0 +1,27 @@
+﻿# Only the web source belongs in a deployment.
+.tools
+.tools/**
+.venv
+.venv/**
+.firecrawl
+.firecrawl/**
+.vercel
+.env*
+**/.env*
+.git
+/data
+/data/**
+infra
+pipeline
+tests
+docs
+databricks
+scripts
+web/node_modules
+web/node_modules/**
+web/.next
+web/.next/**
+web/out
+web/out/**
+web/.vercel
+web/tsconfig.tsbuildinfo

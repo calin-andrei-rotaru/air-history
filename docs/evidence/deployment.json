@@ -1,0 +1,64 @@
+{
+  "url": "https://air-history-mu.vercel.app",
+  "deploymentId": "dpl_2BoRDbFu58FgHiZg7aqwvnwEEd2a",
+  "readyState": "READY",
+  "update": "Romanian UI, light/dark/system themes, explanatory indicators and interactive charts",
+  "checks": [
+    {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/142.0",
+      "status": 200,
+      "language": "ro",
+      "romanianDashboard": true
+    },
+    {
+      "userAgent": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) Mobile/15E148",
+      "status": 200,
+      "language": "ro",
+      "romanianDashboard": true
+    }
+  ],
+  "assets": [
+    {
+      "path": "/_next/static/immutable/chunks/1m8nt606gsszn.css",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/41wmr_4k1grm3.js",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/0fxf9s6twxsry.js",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/turbopack-3xd-7z66s-4wg.js",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/02mm7rgq66t3w.js",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/0_lks3gg116n1.js",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+      "status": 200
+    },
+    {
+      "path": "/_next/static/immutable/chunks/12sv6axi8ug08.js",
+      "status": 200
+    }
+  ],
+  "snapshotStatus": 200,
+  "snapshotSha256": "a7300f3f220725ad91a4d0bb7ebe66ea3b631b337ac47aca3a84d98e2611c963",
+  "snapshotMatchesLocal": true,
+  "seriesCount": 5,
+  "browserVisualSmoke": "Not run: no browser provider; native pipe unavailable",
+  "deploymentPackage": {
+    "files": 12,
+    "bytes": 276634,
+    "strategy": "Explicit clean staging directory containing web source only"
+  }
+}
