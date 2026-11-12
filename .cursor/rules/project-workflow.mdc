@@ -1,0 +1,7 @@
+---
+description: Regular commits and documentation for the Aer Iași project
+alwaysApply: true
+---
+
+Follow the repository's AGENTS.md for commit cadence, documentation, validation,
+Romanian UI conventions and credential handling. These rules apply project-wide.

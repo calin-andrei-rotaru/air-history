@@ -19,6 +19,3 @@ web/tsconfig.tsbuildinfo
 infra/.terraform/
 spark-warehouse/
 artifacts/
-
-.vercel
-.env*
