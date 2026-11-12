@@ -64,3 +64,61 @@ Rezultatele executate și limitele se completează la fiecare etapă.
 - `npm test`: 11/11; `npm run typecheck`: trecut; `npm run build`: trecut.
   Rutele stațiilor sunt generate static. Capturi și interacțiuni în browser:
   indisponibile, nu executate.
+
+## Checkpoint 2 — rapoarte și verificări
+
+Ruta `/rapoarte/` citește `statie`, `poluant`, `de_la`, `pana_la` din URL.
+`useSearchParams` este izolat în Suspense pentru export static; `router.push`
+păstrează istoricul navigării. Formularul are selecție în curs și selecție
+aplicată distincte, etichetate explicit; exportul este dezactivat până la
+aplicarea modificărilor. La schimbarea stației, poluantul indisponibil este
+înlocuit cu unul disponibil și apare un mesaj. Un URL direct IS-3/PM2,5
+produce o stare goală explicită în raport, fără CSV; pagina stației oferă
+fallback explicat către PM10.
+
+Intervalele sunt inclusive, validate ca date calendaristice și limitate la
+snapshot. Acoperirea raportului însumează toate orele selecției; media este
+ponderată numai din zilele publicate, cu numitorul afișat. Nu putem recupera
+din snapshot mediile orare ale unei subperioade suprimate, deci nu prezentăm
+această medie drept media tuturor orelor valide. Harta orară rămâne pe fereastra
+completă și este etichetată ca atare.
+
+CSV: UTF-8 cu BOM, separator virgulă, terminatoare CRLF, punct zecimal, date
+locale ISO, precizia numerică originală. Antet stabil:
+
+```text
+data_locala,statie_id,statie,poluant,unitate,valoare,ore_valide,ore_asteptate,stare
+```
+
+Stări: `publicata`, `acoperire_insuficienta`, `fara_ore_valide`. O valoare null
+devine câmp gol, niciodată zero. Textele sunt citate conform CSV, cu protecție
+pentru nume care ar putea fi interpretate ca formule în foi de calcul.
+
+Verificările au crescut la 19 teste: regresii existente, asociere EEA/ID,
+scară și zi comune, stație fără coordonate, fallback PM2,5, URL round-trip,
+date invalide/inversate/în afara arhivei, raport de o zi cu 25 ore, șapte goluri,
+selecție fără serie, ponderare pe interval și CSV. Componenta SVG reală este
+randată în Node pentru 1/2/3/7/30 zile și valori toate null; aceasta a identificat
+și corectat avertismente React pentru elementele SVG `title`.
+
+Markerii actualizează selecția în loc, fără recrearea elementelor și pierderea
+focusului. Verificare prin cod, nu prin interacțiune în browser.
+
+`node scripts/check-web-export.mjs` verifică cele nouă rute de produs, limba
+română, landmark-ul principal, atribuirea, existența linkurilor/asset-urilor
+interne și identitatea byte cu byte a snapshotului exportat. Aceeași comandă
+rulează în CI după build.
+
+## Publicare și limite
+
+Proiectul Vercel existent rămâne legat de GitHub, cu director rădăcină `web`.
+`./scripts/deploy-web.ps1 -Preview` pregătește o copie curată a surselor și
+creează un preview; fără `-Preview`, scriptul păstrează comportamentul de
+publicare în producție. Niciun runtime local sau fișier `.env` nu este copiat.
+
+Browserul nu este conectat. Rămân de verificat vizual și prin interacțiune:
+1440 px / 390 px, meniu mobil, tastele markerilor, filtre și card sincronizat,
+Back/Forward real, descărcarea în browser, lipsa tile-urilor și tema memorată.
+Componentele și logica sunt implementate; nu declarăm aceste scenarii testate
+prin browser. Nu au fost necesare modificări ale pipeline-ului; testele Python
+locale nu sunt reluate pentru acest redesign. CI păstrează regresiile Python.

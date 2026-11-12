@@ -2,9 +2,10 @@
 
 # Aer Iași
 
-**Istoricul calității aerului din Iași, pe înțelesul tău.**
-Măsurători reale de PM10 și PM2,5, o interfață în română și un pipeline PySpark
-reproductibil care păstrează vizibile datele lipsă.
+**Portalul de istoric al calității aerului din Iași, pe înțelesul tău.**
+Hartă interactivă, istoricul stațiilor și rapoarte CSV din măsurători reale de
+PM10 și PM2,5. Interfață în română, teme luminoasă/întunecată și un pipeline
+PySpark reproductibil care păstrează vizibile datele lipsă.
 
 [![CI](https://github.com/smasher421/air-history/actions/workflows/ci.yml/badge.svg)](https://github.com/smasher421/air-history/actions/workflows/ci.yml)
 [![Demo](https://img.shields.io/badge/Demo-Vercel-08776e)](https://air-history-mu.vercel.app)
@@ -17,7 +18,11 @@ reproductibil care păstrează vizibile datele lipsă.
 
 ## Ce poți explora
 
+- **Hartă istorică a Iașului**, cu coordonate EEA verificate, filtre de zi/poluant,
+  legendă de concentrații și listă accesibilă chiar când fundalul hărții nu se încarcă.
 - **Trei stații din Iași**, cu selecție separată pentru PM10 și PM2,5, unde există date.
+- **Rapoarte zilnice**, cu interval inclusiv, filtre păstrate în URL, tabel,
+  grafic și CSV UTF-8. Zilele suprimate rămân în export cu valoare goală.
 - **Evoluția zilnică**, cu inspectarea unei zile prin atingere sau tastatură și un
   reper OMS opțional, explicat în contextul mediilor zilnice.
 - **Tipare pe zile și ore**, cu aceeași scară între stații pentru același poluant
@@ -26,6 +31,13 @@ reproductibil care păstrează vizibile datele lipsă.
   acoperirea. 100% acoperire înseamnă date complete, nu aer fără poluare.
 - **Teme luminoasă, întunecată și sistem**, preferință memorată, animații discrete
   și respectarea setării de mișcare redusă.
+
+**Traseu:** [Acasă și hartă](https://air-history-mu.vercel.app/) →
+[Stații](https://air-history-mu.vercel.app/statii/) →
+[Rapoarte](https://air-history-mu.vercel.app/rapoarte/).
+[Metodologia](https://air-history-mu.vercel.app/metodologie/),
+[poluanții](https://air-history-mu.vercel.app/poluanti/) și
+[resursele oficiale](https://air-history-mu.vercel.app/resurse/) au pagini proprii.
 
 ## Date reale, cu limite explicite
 
@@ -43,7 +55,7 @@ este publicată numai cu cel puțin **75% ore valide**. Datele lipsă nu devin z
 iar mediile pe 30 de zile nu sunt prezentate drept scoruri AQI.
 Vezi [proveniența, regulile și dovezile](docs/implementation.md).
 
-## Pornește dashboard-ul local
+## Pornește portalul local
 
 Necesită **Node.js 24**. Setul real de date este inclus în proiect; nu ai nevoie
 de cont Databricks sau AWS pentru a deschide aplicația.
@@ -61,6 +73,7 @@ Deschide **http://localhost:3000**. Verificările interfeței:
 npm test
 npm run typecheck
 npm run build
+node ../scripts/check-web-export.mjs
 ```
 
 Pentru ingestie și transformări: **Python 3.11, Java 17, Spark 3.5.3 și Delta 3.2.0**.
@@ -76,7 +89,7 @@ flowchart LR
   B --> S[Silver: UTC, deduplicare, validitate]
   S --> G[Gold: medii zilnice și orare]
   G --> V[Validarea contractului JSON]
-  V --> W[Dashboard Next.js pe Vercel]
+  V --> W[Portal Next.js pe Vercel]
 ```
 
 `pipeline/` conține ingestia și transformările; `web/`, interfața;
@@ -87,7 +100,7 @@ flowchart LR
 
 - **Disponibile:** demo Vercel, pipeline local, snapshot real și verificarea
   repetării unui batch fără schimbarea celor **37.870 de chei Silver** sau a rezultatelor Gold.
-- **Verificate local:** nouă teste pipeline, șapte teste frontend, tipuri,
+- **Verificate local:** nouă teste pipeline, 19 teste frontend, tipuri,
   build de producție, formatare și validare Terraform. CI repetă verificările pe GitHub.
 - **În așteptare:** un workspace și o rulare Databricks; teste vizuale/de interacțiune
   desktop și mobil; plan/apply AWS după confirmarea contului și bugetului.
@@ -99,6 +112,7 @@ Nu există încă refresh programat sau citire S3 în aplicația publicată.
 
 - [Implementare, surse și configurare locală](docs/implementation.md)
 - [Interfață, accesibilitate și surse de inspirație](docs/design.md)
+- [Portal v2: rute, hartă, rapoarte și verificări](docs/portal-v2.md)
 - [Pregătirea rulării Databricks](databricks/README.md)
 - [Infrastructura S3 și pașii Terraform](infra/README.md)
 - [Changelog](CHANGELOG.md) și [ghid de contribuție](CONTRIBUTING.md)

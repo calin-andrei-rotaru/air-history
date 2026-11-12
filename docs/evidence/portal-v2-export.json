@@ -1,0 +1,7 @@
+{
+  "routes": 9,
+  "internalLinksAndAssets": 245,
+  "snapshotSha256": "a7300f3f220725ad91a4d0bb7ebe66ea3b631b337ac47aca3a84d98e2611c963",
+  "checks": "Romanian HTML, one main landmark, attribution, local links/assets, identical snapshot",
+  "browserVerification": false
+}

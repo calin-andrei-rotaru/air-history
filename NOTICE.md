@@ -18,7 +18,18 @@ Manrope is distributed by `@fontsource-variable/manrope` under the SIL Open Font
 License 1.1. Its upstream licence is retained in
 [docs/licenses/Manrope-OFL.txt](docs/licenses/Manrope-OFL.txt).
 
-## Application code
+## Map and map library
+
+The basemap is © OpenStreetMap contributors, available under the
+[Open Database License](https://www.openstreetmap.org/copyright). Tiles are
+requested by the browser from OpenStreetMap's standard HTTPS tile service;
+normal HTTP caching applies, with no bulk download or offline prefetch.
+See the [tile usage policy](https://operations.osmfoundation.org/policies/tiles/).
+
+Leaflet 1.9.4 is distributed under BSD-2-Clause. Its licence is retained in
+[docs/licenses/Leaflet-LICENSE.txt](docs/licenses/Leaflet-LICENSE.txt).
+
+## Application code licence
 
 No open-source licence for the application code has been selected by the owner.
 The EEA's CC BY 4.0 data licence and Manrope's font licence do not extend to the

@@ -11,6 +11,7 @@ export default function StationMap({readings,selected,onSelect,scale}:Props) {
   const map = useRef<Leaflet.Map | null>(null);
   const library = useRef<typeof Leaflet | null>(null);
   const markers = useRef<Leaflet.LayerGroup | null>(null);
+  const stationMarkers = useRef(new Map<string,Leaflet.Marker>());
   const tiles = useRef<Leaflet.TileLayer | null>(null);
   const [ready,setReady] = useState(false);
   const [error,setError] = useState("");
@@ -49,6 +50,7 @@ export default function StationMap({readings,selected,onSelect,scale}:Props) {
     if(!ready || !library.current || !markers.current) return;
     const L=library.current;
     markers.current.clearLayers();
+    stationMarkers.current.clear();
     readings.filter(r=>r.hasCoordinates).forEach(reading=>{
       const {station,day,state}=reading;
       const content=document.createElement("span");
@@ -61,12 +63,21 @@ export default function StationMap({readings,selected,onSelect,scale}:Props) {
       const marker=L.marker([station.latitude,station.longitude],{icon:L.divIcon({html:content,className:"station-marker",iconSize:[76,48],iconAnchor:[38,24]}),title:label,alt:label,keyboard:true,zIndexOffset:selected===station.id?1000:0});
       marker.on("click",()=>onSelectRef.current(station.id));
       marker.addTo(markers.current!);
+      stationMarkers.current.set(station.id,marker);
       const element=marker.getElement();
       element?.setAttribute("aria-pressed",String(selected===station.id));
       element?.setAttribute("aria-label",label);
       element?.addEventListener("keydown",event=>{if(event.key===" "){event.preventDefault();onSelectRef.current(station.id);}});
     });
-  },[readings,selected,scale,ready]);
+  },[readings,scale,ready]);
+  useEffect(()=>{
+    // Update selection in place: replacing marker DOM would lose keyboard focus.
+    stationMarkers.current.forEach((marker,id)=>{
+      marker.getElement()?.setAttribute("aria-pressed",String(id===selected));
+      marker.getElement()?.querySelector(".map-pin")?.classList.toggle("pin-selected",id===selected);
+      marker.setZIndexOffset(id===selected?1000:0);
+    });
+  },[selected,readings,ready]);
   useEffect(()=>{
     if(!ready || !map.current || !tiles.current) return;
     if(baseMap) tiles.current.addTo(map.current); else tiles.current.remove();

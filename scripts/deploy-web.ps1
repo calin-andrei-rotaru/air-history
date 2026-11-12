@@ -1,5 +1,5 @@
 # Publish only the Next.js source, not local Spark/Python/Java installations.
-param([string]$Scope = 'smasher421')
+param([string]$Scope = 'smasher421', [switch]$Preview)
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
 $projectLink = Join-Path $projectRoot '.vercel/project.json'
@@ -19,7 +19,11 @@ foreach ($file in @('package.json', 'package-lock.json', 'tsconfig.json', 'next.
 Copy-Item -LiteralPath $projectLink -Destination (Join-Path $stagingLink 'project.json')
 Push-Location $stagingRoot
 try {
-    & vercel --yes --prod --scope $Scope
+    if ($Preview) {
+        & vercel --yes --scope $Scope
+    } else {
+        & vercel --yes --prod --scope $Scope
+    }
     if ($LASTEXITCODE -ne 0) { throw 'Vercel deployment failed; check its build output.' }
 } finally {
     Pop-Location

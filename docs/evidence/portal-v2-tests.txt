@@ -1,0 +1,31 @@
+
+> iasi-air-history-web@0.1.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+✔ Romanian formatting uses decimal commas and Bucharest dates (16.2373ms)
+✔ real IS-3 gaps stay missing and coverage is not an air-quality score (0.2324ms)
+✔ period mean weights samples, not heatmap cells equally (0.1689ms)
+✔ line and shaded area both break at missing days (0.2537ms)
+✔ heatmap scale stays tied to the pollutant across all stations (0.3654ms)
+✔ saved theme wins before paint; blocked storage follows the system (2.4901ms)
+✔ light and dark theme text pairs reach WCAG AA normal-text contrast (1.6112ms)
+✔ actual daily chart renders one day, short ranges and all-null days without invalid SVG (62.1943ms)
+✔ map coordinates join to the original EEA metadata by stable ID (0.9653ms)
+✔ map compares a common date and never substitutes an earlier valid day (0.3181ms)
+✔ map scale includes every published daily mean and coordinates can fail independently (3.1876ms)
+✔ station routes preserve PM2.5 where available and fall back at IS-3 (0.4922ms)
+✔ report filters round-trip through a shareable URL, including restored selections (1.328ms)
+✔ calendar dates, reverse ranges and both out-of-bounds ends are rejected (1.6125ms)
+✔ single-day report preserves the 25-hour DST denominator and exact snapshot value (0.8427ms)
+✔ all seven suppressed days retain blank CSV values; all-suppressed range has no invented mean (0.6512ms)
+✔ unavailable series produce an explicit empty result and no CSV (0.2282ms)
+✔ filtered summaries use only selected days and weight only published means (0.2271ms)
+✔ CSV safely quotes future station names and neutralizes spreadsheet formulas (1.9911ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 461.5752

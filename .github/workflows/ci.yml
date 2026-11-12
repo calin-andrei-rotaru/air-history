@@ -32,6 +32,7 @@ jobs:
       - run: npm test
       - run: npm run typecheck
       - run: npm run build
+      - run: node ../scripts/check-web-export.mjs
 
   pipeline:
     name: Pipeline · Spark regressions and snapshot contract

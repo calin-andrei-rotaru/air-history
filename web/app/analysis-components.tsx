@@ -69,14 +69,14 @@ export function Trend({ days, pollutant }: { days: Day[]; pollutant: string }) {
       <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label={`Evoluția mediilor zilnice de ${pollutantLabel(pollutant)}. Întreruperile indică zile fără suficiente date. Folosește selectorul de sub grafic pentru valorile exacte.`}>
         <defs><linearGradient id={gradient} x1="0" y1="0" x2="0" y2="1"><stop stopColor="var(--accent)" stopOpacity=".2" /><stop offset="1" stopColor="var(--accent)" stopOpacity="0" /></linearGradient></defs>
         {[0, 1, 2, 3, 4].map(i => <g key={i}><line className="gridline" x1={left} x2={width-right} y1={y(min+i*(max-min)/4)} y2={y(min+i*(max-min)/4)} /><text className="axis" x={left-12} y={y(min+i*(max-min)/4)+4} textAnchor="end">{number(min+i*(max-min)/4, 0)}</text></g>)}
-        {days.map((d, i) => d.mean === null && <rect key={d.date} className="gap-marker" x={x(i)-6} width="12" y={top} height={baseline-top}><title>{dateLabel(d.date)}: {d.validCount} din {d.expectedCount} ore valide; medie neafișată.</title></rect>)}
+        {days.map((d, i) => d.mean === null && <rect key={d.date} className="gap-marker" x={x(i)-6} width="12" y={top} height={baseline-top}><title>{`${dateLabel(d.date)}: ${d.validCount} din ${d.expectedCount} ore valide; medie neafișată.`}</title></rect>)}
         <path d={paths.area} fill={`url(#${gradient})`} className="trend-area" />
         {showReference && <g className="reference-line"><line x1={left} x2={width-right} y1={y(reference)} y2={y(reference)} /><text x={width-right} y={y(reference)-8} textAnchor="end">OMS: {reference} µg/m³</text></g>}
         <path d={paths.line} className="trend-line" pathLength="1" />
         <line className="selected-line" x1={x(index)} x2={x(index)} y1={top} y2={baseline} />
         {days.map((d, i) => d.mean !== null && <circle key={d.date} cx={x(i)} cy={y(d.mean)} r={i === index ? 6 : 3} className={`trend-dot ${i === index ? "active" : ""}`} />)}
         {[...new Set([0, Math.floor((days.length-1)/4), Math.floor((days.length-1)/2), Math.floor(3*(days.length-1)/4), days.length-1])].map(i => <text key={i} className="axis" x={x(i)} y={height-15} textAnchor={i === days.length-1 ? "end" : i === 0 ? "start" : "middle"}>{dateLabel(days[i].date, true)}</text>)}
-        {days.map((d, i) => <rect key={d.date} className="chart-hit" x={x(i)-(width-left-right)/Math.max(1,days.length-1)/2} y={top} width={(width-left-right)/Math.max(1,days.length-1)} height={baseline-top} onPointerEnter={() => setIndex(i)} onClick={() => setIndex(i)}><title>{dateLabel(d.date)}: {number(d.mean)} µg/m³</title></rect>)}
+        {days.map((d, i) => <rect key={d.date} className="chart-hit" x={x(i)-(width-left-right)/Math.max(1,days.length-1)/2} y={top} width={(width-left-right)/Math.max(1,days.length-1)} height={baseline-top} onPointerEnter={() => setIndex(i)} onClick={() => setIndex(i)}><title>{`${dateLabel(d.date)}: ${number(d.mean)} µg/m³`}</title></rect>)}
       </svg>
     </div>
     <div className="day-inspector">

@@ -1,5 +1,20 @@
 # Interfață și decizii de design
 
+## Portal v2 — 12 noiembrie 2026
+
+Interfața curentă urmează [brief-ul v2 furnizat](handover-v2.md): antet cu
+căutare, navigație albastră, bandă de titlu și breadcrumb, pagină Acasă în
+două coloane, hartă înaintea informațiilor secundare pe mobil. Brandingul
+și conținutul rămân proprii. Nu am importat șabloane sau fotografii.
+
+Rutele sunt generate static. Stațiile păstrează analizele existente, iar
+Rapoarte adaugă un interval inclusiv, URL partajabil și CSV. Culorile hărții
+reprezintă concentrații pe o scară comună, nu un AQI. Lista și cardul stației
+funcționează independent de tile-uri. Preferința de temă și mișcarea redusă
+rămân respectate. [Detalii și verificări v2](portal-v2.md).
+
+## Prima versiune — istoric
+
 
 Actualizarea din 12 noiembrie 2026 adaugă texte și formatare numerică în română,
 teme luminoasă/întunecată/sistem cu preferință memorată, explicații pentru

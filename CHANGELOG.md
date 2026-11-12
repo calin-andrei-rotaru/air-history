@@ -18,6 +18,14 @@
 - Reused daily charts, heatmaps, statistics and themes; made chart geometry
   support one-day and short report intervals.
 - Added methodology, glossary, particulate factsheets and official resources.
+- Added daily reports with inclusive date validation, shareable URL filters,
+  browser-history integration, interval totals, a chart/table and UTF-8 CSV.
+  Suppressed days retain empty values and coverage counts in the export.
+- Added one-day/short/all-missing chart rendering regressions and CSV/selection
+  checks, bringing the frontend suite to 19 tests. Corrected React SVG title
+  warnings and preserved marker keyboard focus during selection updates.
+- Added a static-export link/asset/snapshot check to CI, a Romanian 404 page,
+  OSM/Leaflet attribution and a preview option for the clean Vercel packaging script.
 - Verified 11 frontend tests, TypeScript and static production export at the
   first checkpoint. Browser visual/interaction checks remain unavailable.
 

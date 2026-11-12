@@ -110,6 +110,12 @@ There is no runtime S3 integration or scheduled refresh yet.
 
 ## Pipeline
 
+The v2 web application adds static station routes, a client-only Leaflet map and
+daily report selection/CSV. It does not alter this pipeline, its schema or the
+bundled snapshot. Report means use only published daily means, weighted by their
+valid hours; the station's full-period mean continues to use all valid hours
+through the preaggregated heatmap. See [v2 implementation and checks](portal-v2.md).
+
 ```mermaid
 flowchart LR
   E[EEA API + station metadata] --> R[Original files + manifest]

@@ -125,6 +125,22 @@
 .home-next { padding: 28px 0 0; }
 .home-next h2 { font-size: 20px; }
 .home-next p, .home-next a { font-size: 13px; }
+.report-fields { display: grid; grid-template-columns: 1.2fr .8fr 1fr 1fr; gap: 18px; margin-bottom: 20px; }
+.report-fields label { font-size: 12px; font-weight: 650; min-width: 0; }
+.report-fields select, .report-fields input { display: block; width: 100%; min-width: 0; margin-top: 8px; min-height: 44px; padding: 9px; font-size: 13px; color: var(--ink); background: var(--raised); border: 1px solid var(--line); border-radius: 4px; }
+.report-controls>.text-muted { margin: 18px 0 0; }
+.report-heading { display: flex; justify-content: space-between; align-items: start; flex-wrap: wrap; gap: 15px; }
+.report-heading h2 { margin-bottom: 7px; }
+.report-heading p { color: var(--muted); }
+.report-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border-block: 1px solid var(--line); margin-block: 12px 0; padding-block: 20px; gap: 20px; }
+.report-stats span { font-size: 12px; color: var(--muted); }
+.report-stats strong { display: block; font-size: 30px; font-weight: 600; }
+.report-stats small { font-size: 12px; color: var(--muted); }
+.report-stats p { font-size: 11px; margin: 4px 0 0; }
+.report-result .chart-section { padding-top: 22px; }
+.report-result table { font-size: 12px; }
+.report-bottom { margin-top: 25px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; }
+.share-status { overflow-wrap: anywhere; padding: 12px; background: var(--accent-soft); color: var(--accent-strong); }
 @media (max-width: 900px) {
   .nav-independent { display: none; }
   .portal-nav a { flex: 1; text-align: center; padding-inline: 12px; }
@@ -172,4 +188,8 @@
   .station-list button { flex-direction: row; justify-content: space-between; align-items: center; min-height: 46px; }
   .selected-station { padding: 14px; }
   .selected-station-heading { flex-wrap: wrap; }
+  .report-fields { grid-template-columns: 1fr 1fr; gap: 16px 12px; }
+  .report-fields input, .report-fields select { font-size: 12px; padding-inline: 5px; }
+  .report-stats { grid-template-columns: 1fr; gap: 18px; }
+  .report-stats>div+div { padding-top: 14px; border-top: 1px solid var(--line); }
 }
