@@ -1,0 +1,12 @@
+{
+  "mode": "offline exact overlap replay (no second source retrieval)",
+  "originalBatch": "20261112T141421722030Z",
+  "replayBatch": "20261112T141421722030Z-overlap-replay",
+  "rawRowsBefore": 37870,
+  "rawRowsAfter": 75740,
+  "silverKeysBefore": 37870,
+  "silverKeysAfter": 37870,
+  "goldSha256Before": "bdf9aca28830757c3d00d8f7ff51c0feea2a01905324aeea448ea4272ebc263a",
+  "goldSha256After": "bdf9aca28830757c3d00d8f7ff51c0feea2a01905324aeea448ea4272ebc263a",
+  "passed": true
+}

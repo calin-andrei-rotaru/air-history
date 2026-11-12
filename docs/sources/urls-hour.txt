@@ -1,0 +1,6 @@
+﻿ParquetFileUrl
+https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0083A_00005_101.parquet
+https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0084A_00005_101.parquet
+https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0083A_06001_101.parquet
+https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0084A_06001_101.parquet
+https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0085A_00005_101.parquet

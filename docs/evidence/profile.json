@@ -1,0 +1,108 @@
+{
+  "rawRows": 75740,
+  "silverKeyCount": 37870,
+  "windowRows": 3605,
+  "rejectionCountsInWindow": {
+    "invalid_source_flag": 121,
+    "None": 3484
+  },
+  "files": [
+    {
+      "batchId": "20261112T141421722030Z",
+      "file": "SPO-RO0083A_00005_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z",
+      "file": "SPO-RO0083A_06001_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z",
+      "file": "SPO-RO0084A_00005_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z",
+      "file": "SPO-RO0084A_06001_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z",
+      "file": "SPO-RO0085A_00005_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z-overlap-replay",
+      "file": "SPO-RO0083A_00005_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z-overlap-replay",
+      "file": "SPO-RO0083A_06001_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z-overlap-replay",
+      "file": "SPO-RO0084A_00005_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z-overlap-replay",
+      "file": "SPO-RO0084A_06001_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    },
+    {
+      "batchId": "20261112T141421722030Z-overlap-replay",
+      "file": "SPO-RO0085A_00005_101.parquet",
+      "rows": 7574,
+      "schema": "Samplingpoint: string\nPollutant: int32\nStart: timestamp[ns] not null\nEnd: timestamp[ns] not null\nValue: decimal128(38, 18)\nUnit: string\nAggType: string\nValidity: int32 not null\nVerification: int32 not null\nResultTime: timestamp[ns] not null\nDataCapture: decimal128(38, 18)\nFkObservationLog: string"
+    }
+  ],
+  "coverage": [
+    {
+      "stationId": "RO0083A",
+      "pollutant": "PM10",
+      "validHours": 721,
+      "expectedHours": 721,
+      "publishedDays": 30
+    },
+    {
+      "stationId": "RO0083A",
+      "pollutant": "PM2.5",
+      "validHours": 721,
+      "expectedHours": 721,
+      "publishedDays": 30
+    },
+    {
+      "stationId": "RO0084A",
+      "pollutant": "PM10",
+      "validHours": 720,
+      "expectedHours": 721,
+      "publishedDays": 30
+    },
+    {
+      "stationId": "RO0084A",
+      "pollutant": "PM2.5",
+      "validHours": 720,
+      "expectedHours": 721,
+      "publishedDays": 30
+    },
+    {
+      "stationId": "RO0085A",
+      "pollutant": "PM10",
+      "validHours": 602,
+      "expectedHours": 721,
+      "publishedDays": 23
+    }
+  ]
+}

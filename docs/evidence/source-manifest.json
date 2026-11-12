@@ -1,0 +1,80 @@
+{
+  "batchId": "20261112T141421722030Z",
+  "retrievedAt": "2026-11-12T14:14:21.722030+00:00",
+  "source": "https://www.eea.europa.eu/en/datahub/datahubitem-view/778ef9f5-6293-4846-badd-56a29c70880d",
+  "endpoint": "https://eeadmz1-downloads-api-appservice.azurewebsites.net/ParquetFile/urls",
+  "query": {
+    "countries": [
+      "RO"
+    ],
+    "cities": [
+      "Iasi"
+    ],
+    "pollutants": [
+      "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/5",
+      "http://dd.eionet.europa.eu/vocabulary/aq/pollutant/6001"
+    ],
+    "dataset": 1,
+    "aggregationType": "hour",
+    "dateTimeStart": "2026-10-11T21:00:00+00:00",
+    "dateTimeEnd": "2026-11-10T22:00:00+00:00"
+  },
+  "window": {
+    "start": "2026-10-12",
+    "endExclusive": "2026-11-11",
+    "timezone": "Europe/Bucharest"
+  },
+  "sourceTimezone": "+01:00",
+  "metadataQuery": {
+    "url": "https://air.discomap.eea.europa.eu/arcgis/rest/services/AirQuality/AirQualityDownloadServiceEUMonitoringStations/MapServer/0/query",
+    "params": {
+      "where": "CountryCode='RO' AND AirQualityStationEoICode IN ('RO0083A','RO0084A','RO0085A')",
+      "outFields": "*",
+      "outSR": 4326,
+      "f": "json"
+    }
+  },
+  "fileCount": 5,
+  "files": [
+    {
+      "name": "SPO-RO0083A_00005_101.parquet",
+      "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0083A_00005_101.parquet",
+      "bytes": 195843,
+      "sha256": "c45eeaa6f2810b3a30434ab81bfa77edd3ebe24013ccbef3840cfb3794abc92c",
+      "etag": "0x8DF40C6DC83B578",
+      "lastModified": "Thu, 12 Nov 2026 14:11:35 GMT"
+    },
+    {
+      "name": "SPO-RO0083A_06001_101.parquet",
+      "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0083A_06001_101.parquet",
+      "bytes": 192716,
+      "sha256": "23d28cccbcadf97c5279f2ee6407f9ed1a061eb2db2ad8a8b06b66eee34bac9f",
+      "etag": "0x8DF40C6DE7941E4",
+      "lastModified": "Thu, 12 Nov 2026 14:11:39 GMT"
+    },
+    {
+      "name": "SPO-RO0084A_00005_101.parquet",
+      "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0084A_00005_101.parquet",
+      "bytes": 194832,
+      "sha256": "cc46197c2a0fa77cd947ef8e4431071f09bcb37fadd2c656feb8b18e1923f249",
+      "etag": "0x8DF40C6DF78638C",
+      "lastModified": "Thu, 12 Nov 2026 14:11:40 GMT"
+    },
+    {
+      "name": "SPO-RO0084A_06001_101.parquet",
+      "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0084A_06001_101.parquet",
+      "bytes": 193613,
+      "sha256": "274c38a42fd5b9be90ececdaa068563549e282a94c134d51cdd5319798a4e23c",
+      "etag": "0x8DF40C6E1747924",
+      "lastModified": "Thu, 12 Nov 2026 14:11:44 GMT"
+    },
+    {
+      "name": "SPO-RO0085A_00005_101.parquet",
+      "url": "https://eeadmz1batchservice02.blob.core.windows.net/airquality-p/RO/SPO-RO0085A_00005_101.parquet",
+      "bytes": 181916,
+      "sha256": "723d6e2ec7cfdd52e24ae39b7362019ed3526612d66665e4c5f41283dde5454c",
+      "etag": "0x8DF40C6E26E1F74",
+      "lastModified": "Thu, 12 Nov 2026 14:11:45 GMT"
+    }
+  ]
+}

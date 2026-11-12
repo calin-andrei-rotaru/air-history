@@ -1,0 +1,7872 @@
+{
+  "schemaVersion": 1,
+  "city": "Iași",
+  "generatedAt": "2026-11-12T14:28:34.084380+00:00",
+  "window": {
+    "start": "2026-10-12",
+    "endExclusive": "2026-11-11",
+    "days": 30,
+    "timezone": "Europe/Bucharest"
+  },
+  "source": {
+    "name": "European Environment Agency",
+    "url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/778ef9f5-6293-4846-badd-56a29c70880d",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "dataset": "E2a · provisional",
+    "sourceTimezone": "+01:00",
+    "attribution": "© European Environment Agency; measurements reported by Romania. Aggregated by Iași Air History.",
+    "batchIds": [
+      "20261112T141421722030Z",
+      "20261112T141421722030Z-overlap-replay"
+    ]
+  },
+  "latestMeasurement": "2026-11-10T22:00:00+00:00",
+  "stations": [
+    {
+      "id": "RO0083A",
+      "name": "IS-1",
+      "latitude": 47.15680000012871,
+      "longitude": 27.574900000220616
+    },
+    {
+      "id": "RO0084A",
+      "name": "IS-2",
+      "latitude": 47.15099999998527,
+      "longitude": 27.581899999901246
+    },
+    {
+      "id": "RO0085A",
+      "name": "IS-3",
+      "latitude": 47.15779999989108,
+      "longitude": 27.612699999753644
+    }
+  ],
+  "series": [
+    {
+      "stationId": "RO0083A",
+      "pollutant": "PM10",
+      "sourceUnit": "ug.m-3",
+      "unit": "µg/m³",
+      "latestMeasurement": "2026-11-10T22:00:00+00:00",
+      "daily": [
+        {
+          "date": "2026-10-12",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 13.019,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-13",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.2202,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-14",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 23.2795,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-15",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 21.6152,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-16",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.0573,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-17",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.1495,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-18",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.5114,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-19",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.7333,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-20",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.0527,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-21",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.2785,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.9976,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-23",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.9228,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-24",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 16.6604,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-25",
+          "expectedCount": 25,
+          "validCount": 25,
+          "mean": 18.3063,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-26",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.5034,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-27",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.4566,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-28",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.6335,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-29",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 28.1141,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-30",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 29.931,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-31",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 21.3152,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-01",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 31.6268,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-02",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 28.0138,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-03",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 24.6733,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-04",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 20.9226,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-05",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 26.6395,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-06",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 24.9517,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-07",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 20.1843,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-08",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 54.6345,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-09",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 60.1759,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-10",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 31.9427,
+          "coverage": 1.0
+        }
+      ],
+      "heatmap": [
+        {
+          "weekday": 0,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 33.4016,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.8753,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 23.9602,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.8916,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.671,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 25.8745,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 31.244,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 31.4186,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 27.0705,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 28.2453,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 27.5963,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 26.3229,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.861,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.1785,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.056,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.6261,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.25,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.5678,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 27.0698,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 32.9369,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 34.1674,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 30.2369,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 26.8814,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 23.5343,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.2809,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.6545,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.8502,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.5377,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.3112,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.2815,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.3356,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 23.572,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 23.138,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 23.8875,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.1846,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.0963,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.1969,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.1904,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.8173,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.8857,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.7623,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.7791,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.8122,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.9698,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.768,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.1856,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 28.0697,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 27.292,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.9057,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.6796,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.5962,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.18,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.7652,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.2022,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.6382,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.3221,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.8411,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.5155,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.5037,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.5695,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.0646,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.8409,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.5309,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.7979,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.8872,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.7218,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.4436,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.3825,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.3781,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 30.7391,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 31.2101,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.9685,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.7091,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.6676,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.3258,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.8989,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.4172,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.9457,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.3924,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.0541,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.9073,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.0481,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.4601,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.6793,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.3425,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.0274,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.5342,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.4365,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.4485,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.4419,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.6721,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 32.4608,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.7906,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.7684,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.1916,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.5782,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.44,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.1387,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.8433,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.926,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.2854,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.5826,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.5844,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.4636,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.9132,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.4402,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.5303,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.9622,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.2511,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.3391,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.6125,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.04,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.7296,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.7704,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.4433,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.6864,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.862,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.0071,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.2036,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.1222,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.1242,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.9399,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.0376,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.087,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.7883,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.333,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.5359,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.9303,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.9023,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.5754,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.8288,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.3753,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.716,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.2562,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.3824,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.4419,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.1662,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.5469,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.8888,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.3306,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.6953,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.0377,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 31.9786,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.9584,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.2943,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 31.8658,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 30.1408,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 31.2111,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.9086,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.0712,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.777,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 30.6494,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.12,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.3983,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.5507,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.5003,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.9052,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.4827,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.0369,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.9303,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.5855,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.3626,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 51.5118,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 54.1574,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 46.4383,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 51.963,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 40.4382,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 31.9483,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "stationId": "RO0083A",
+      "pollutant": "PM2.5",
+      "sourceUnit": "ug.m-3",
+      "unit": "µg/m³",
+      "latestMeasurement": "2026-11-10T22:00:00+00:00",
+      "daily": [
+        {
+          "date": "2026-10-12",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.3194,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-13",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.0531,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-14",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 15.729,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-15",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.1536,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-16",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.7206,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-17",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.6779,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-18",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.1328,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-19",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.3667,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-20",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.3733,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-21",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.3279,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.9069,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-23",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.0138,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-24",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.6766,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-25",
+          "expectedCount": 25,
+          "validCount": 25,
+          "mean": 13.4947,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-26",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.9069,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-27",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.9707,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-28",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.8385,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-29",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.0149,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-30",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 19.5078,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-31",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.1384,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-01",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 23.0444,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-02",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 19.0879,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-03",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.1277,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-04",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.9038,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-05",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.0016,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-06",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.2261,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-07",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.3444,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-08",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 39.3015,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-09",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 43.3334,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-10",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 23.2169,
+          "coverage": 1.0
+        }
+      ],
+      "heatmap": [
+        {
+          "weekday": 0,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.7296,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.0927,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.7641,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.6814,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.202,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.512,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.7559,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.8684,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.2326,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.4341,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.9053,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.1219,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.9398,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.7477,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.0443,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.5079,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.3787,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.4113,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.66,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.0354,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.4373,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.8351,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.3066,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.2644,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.6852,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.3896,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.6604,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.3441,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.9529,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.1742,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.1193,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.6487,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.8485,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.374,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.2808,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.1033,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 9.5753,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.1873,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.0568,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.6057,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.9014,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 13.1332,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.4475,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.688,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.643,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.7284,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.4725,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.9409,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.0279,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.6447,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.4157,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.2967,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.5593,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.2957,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.3501,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.6693,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.662,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.7804,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.662,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2697,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.8308,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.8132,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.2882,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.992,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.773,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.8841,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.1643,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.9476,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.8732,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.7275,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.2422,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.6261,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.0249,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.1813,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.5307,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.7977,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.6016,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.9307,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.679,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.1641,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.3272,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.7566,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.7594,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.9811,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.1003,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.81,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.225,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.7911,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.9052,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.0686,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.9896,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.5882,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.0832,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.003,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.2888,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.8744,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.7241,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.4735,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.3574,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.4283,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.2039,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.4203,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.0921,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.7657,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.9452,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.6279,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.0511,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.4391,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.797,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.7283,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.7928,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.3197,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.6251,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.6957,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.8105,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.3602,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.4927,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.664,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.4769,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.5183,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.8455,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.9544,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.2293,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.7993,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.6584,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2077,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5917,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.9757,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.0957,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.263,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.1866,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.843,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.1824,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.2953,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.6796,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.7864,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.9395,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.3185,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.4564,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.3922,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.1264,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.3466,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.1773,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.6726,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.7789,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.9475,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.3378,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 23.3993,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.9136,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.3345,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.7646,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.7515,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.9205,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.6069,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.2892,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.8729,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.7068,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.5739,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.4286,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.0798,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.8263,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.2496,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 35.9212,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 39.7808,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 33.3648,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 37.1333,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.0222,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.3604,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "stationId": "RO0084A",
+      "pollutant": "PM10",
+      "sourceUnit": "ug.m-3",
+      "unit": "µg/m³",
+      "latestMeasurement": "2026-11-10T22:00:00+00:00",
+      "daily": [
+        {
+          "date": "2026-10-12",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.8614,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-13",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 15.1411,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-14",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.1191,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-15",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 19.3358,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-16",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.4273,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-17",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.3246,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-18",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.9111,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-19",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 6.028,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-20",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.2431,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-21",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.8458,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "expectedCount": 24,
+          "validCount": 23,
+          "mean": 13.9059,
+          "coverage": 0.9583333333333334
+        },
+        {
+          "date": "2026-10-23",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.3701,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-24",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 15.3991,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-25",
+          "expectedCount": 25,
+          "validCount": 25,
+          "mean": 17.1569,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-26",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.8913,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-27",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.3795,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-28",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.8545,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-29",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 23.346,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-30",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 26.5124,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-31",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 16.3073,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-01",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 26.1872,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-02",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 27.4396,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-03",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 22.3458,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-04",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 19.6514,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-05",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 28.5326,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-06",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 20.9772,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-07",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 16.5522,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-08",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 42.3491,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-09",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 55.134,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-10",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 29.6226,
+          "coverage": 1.0
+        }
+      ],
+      "heatmap": [
+        {
+          "weekday": 0,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 28.6285,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.8862,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.0638,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.5296,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.5961,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.7739,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.9937,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 26.3684,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 26.19,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.5682,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.2316,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.4545,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.3265,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.5091,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.595,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.0201,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.6531,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.3647,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 25.3816,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 25.2154,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 30.7605,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 29.4793,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 25.0044,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.5064,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.6862,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.0952,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.9412,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.0416,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.3978,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.9625,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.1255,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.131,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.1725,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.3763,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.004,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.3481,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.3132,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.5031,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.8531,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.0654,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.5028,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.2727,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.0743,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 21.4675,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 22.8518,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 24.6409,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 27.4315,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 27.0559,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.4871,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.0686,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.9513,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.0229,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.5166,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.6503,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.5114,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.0635,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.104,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.1133,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.932,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.7952,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.0475,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.2741,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.0268,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.851,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.5421,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.6777,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.5721,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.2926,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.1748,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.2422,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.018,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.8899,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.4355,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.2668,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.9715,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.824,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.4384,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.5754,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.8256,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.7506,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.0214,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 23.4612,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.307,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.4263,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.3259,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 16.715,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.2648,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.2201,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.3873,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.1958,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 28.1569,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 31.6515,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 28.469,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.0013,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.0449,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.6875,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.6991,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.0855,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.4176,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.9833,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.4441,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.3269,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.9256,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.3735,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.6584,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.2725,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.3428,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.497,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.752,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.8306,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.2391,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.189,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.3474,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.1609,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.7456,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.3419,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.5548,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.2766,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.1929,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.0642,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.31,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.5195,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.6163,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.2447,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.8207,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.8201,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.0293,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2679,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.5803,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.4354,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.0118,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.3032,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.052,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.5843,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.1769,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2658,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2684,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.9383,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.5008,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.8903,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.1977,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.88,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.4646,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.3206,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.0478,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.0996,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.6679,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 28.7215,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.4003,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.0398,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 24.4229,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 25.0943,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 22.2801,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.8963,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.6558,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.6902,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.75,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.0412,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.1632,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.9787,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.2353,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.8013,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.3544,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 39.6921,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 39.9744,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 36.9712,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 40.115,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.6411,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "stationId": "RO0084A",
+      "pollutant": "PM2.5",
+      "sourceUnit": "ug.m-3",
+      "unit": "µg/m³",
+      "latestMeasurement": "2026-11-10T22:00:00+00:00",
+      "daily": [
+        {
+          "date": "2026-10-12",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.9707,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-13",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.7365,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-14",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.0719,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-15",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.1927,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-16",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.1964,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-17",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.4629,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-18",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 5.1617,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-19",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 3.2992,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-20",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 5.8384,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-21",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.5948,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "expectedCount": 24,
+          "validCount": 23,
+          "mean": 8.3054,
+          "coverage": 0.9583333333333334
+        },
+        {
+          "date": "2026-10-23",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.9658,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-24",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 10.8509,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-25",
+          "expectedCount": 25,
+          "validCount": 25,
+          "mean": 11.7712,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-26",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.2712,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-27",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.9647,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-28",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.4587,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-29",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.9885,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-30",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 15.4342,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-31",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.8131,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-01",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.5207,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-02",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.3752,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-03",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 15.5694,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-04",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.9657,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-05",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.0914,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-06",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.6455,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-07",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.4529,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-08",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 30.8416,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-09",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 40.3023,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-10",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 20.9129,
+          "coverage": 1.0
+        }
+      ],
+      "heatmap": [
+        {
+          "weekday": 0,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.5196,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.7315,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.0692,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.8583,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.1539,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.2035,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.0699,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.3251,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.0746,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.0808,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.9474,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.696,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.4924,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.3174,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 8.802,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 8.0737,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.2781,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.9401,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.6688,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.364,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.2375,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 19.7331,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 17.7175,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 0,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.495,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 16.0186,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.853,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 13.3027,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.1238,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.1182,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.4268,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.1819,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 13.7835,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.0576,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 8.6041,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 8.8099,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 7.1603,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 6.024,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 6.8806,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 8.0758,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 8.7812,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 9.5649,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.283,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.9079,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 13.4231,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 14.8759,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 15.9505,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.6595,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 18.0379,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.998,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.1666,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.5656,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.0556,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.4508,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.1748,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.7636,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.3299,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2206,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.8617,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.9415,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.1402,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.5334,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.3087,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.5524,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.1036,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.1898,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.0543,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.3153,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.8696,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.1571,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.4453,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.8195,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.5288,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.0448,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.7089,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.8336,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.8203,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.438,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.7682,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.0395,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.1177,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.1332,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.0012,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.8032,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.4662,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.222,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.077,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.4338,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.8169,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.7946,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.3852,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.1859,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 20.0156,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.4017,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.8179,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.3595,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.7263,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.8687,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.1878,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.5331,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.6366,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.1648,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.8111,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.2927,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.2076,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.2892,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.7033,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5102,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.0362,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.6287,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.214,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.3593,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.4995,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.8357,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.6466,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5453,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.092,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.5403,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.874,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.8214,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.1533,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.3068,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5972,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5886,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.697,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.1707,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.4784,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.3382,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.506,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.2958,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.6473,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.6049,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.7804,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.642,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 5.1716,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 4.41,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.8177,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.9309,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.2144,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.4967,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.73,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.343,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 14.7244,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.4367,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.5506,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.0005,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.0393,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.9551,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 20.5571,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 18.8358,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 19.3258,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.8697,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 17.8781,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 15.6681,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.1269,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.0381,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.0177,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.9749,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.406,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 5.653,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 5.7162,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 6.4555,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.3697,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 16.582,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 26.0094,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.7701,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 27.6013,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 29.8275,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 6,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 21.8968,
+          "coverage": 1.0
+        }
+      ]
+    },
+    {
+      "stationId": "RO0085A",
+      "pollutant": "PM10",
+      "sourceUnit": "ug.m-3",
+      "unit": "µg/m³",
+      "latestMeasurement": "2026-11-10T22:00:00+00:00",
+      "daily": [
+        {
+          "date": "2026-10-12",
+          "expectedCount": 24,
+          "validCount": 0,
+          "mean": null,
+          "coverage": 0.0
+        },
+        {
+          "date": "2026-10-13",
+          "expectedCount": 24,
+          "validCount": 12,
+          "mean": null,
+          "coverage": 0.5
+        },
+        {
+          "date": "2026-10-14",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.0328,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-15",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 18.2547,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-16",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.401,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-17",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.8468,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-18",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 15.5673,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-19",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 13.4114,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-20",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 11.4126,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-21",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.9545,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-22",
+          "expectedCount": 24,
+          "validCount": 9,
+          "mean": null,
+          "coverage": 0.375
+        },
+        {
+          "date": "2026-10-23",
+          "expectedCount": 24,
+          "validCount": 13,
+          "mean": null,
+          "coverage": 0.5416666666666666
+        },
+        {
+          "date": "2026-10-24",
+          "expectedCount": 24,
+          "validCount": 1,
+          "mean": null,
+          "coverage": 0.041666666666666664
+        },
+        {
+          "date": "2026-10-25",
+          "expectedCount": 25,
+          "validCount": 0,
+          "mean": null,
+          "coverage": 0.0
+        },
+        {
+          "date": "2026-10-26",
+          "expectedCount": 24,
+          "validCount": 15,
+          "mean": null,
+          "coverage": 0.625
+        },
+        {
+          "date": "2026-10-27",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.3183,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-28",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.754,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-29",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.07,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-30",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.3281,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-10-31",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.0151,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-01",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.4622,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-02",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.4501,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-03",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 9.5947,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-04",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.6671,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-05",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.1934,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-06",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 8.4073,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-07",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 7.644,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-08",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 14.6187,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-09",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 17.6917,
+          "coverage": 1.0
+        },
+        {
+          "date": "2026-11-10",
+          "expectedCount": 24,
+          "validCount": 24,
+          "mean": 12.2575,
+          "coverage": 1.0
+        }
+      ],
+      "heatmap": [
+        {
+          "weekday": 0,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 16.4382,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 16.9148,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 16.7006,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 16.184,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 15.8769,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 16.1006,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 15.0759,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 15.3356,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 15.3491,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 0,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 14.2752,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 13.3976,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 11.4021,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 10.2616,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 8.8802,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 7.964,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 8.0319,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 8.7766,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.3294,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 11.319,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 11.3373,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 11.6114,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 11.3308,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 10.4491,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 0,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.7116,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 0,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.4288,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 1,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.6289,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 2,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.3157,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.4582,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 4,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.209,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 5,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.6353,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 6,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.1429,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 7,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 10.6694,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 8,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.7662,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 9,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.4062,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 10,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 8.6905,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 11,
+          "expectedCount": 5,
+          "validCount": 4,
+          "mean": 9.9674,
+          "coverage": 0.8
+        },
+        {
+          "weekday": 1,
+          "hour": 12,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.493,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 13,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.0561,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 14,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 9.9606,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 15,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 9.9011,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 16,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.3768,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 17,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 10.7541,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 18,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 11.156,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 19,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.0492,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 20,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.8033,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 21,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 13.4489,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 22,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 13.692,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 1,
+          "hour": 23,
+          "expectedCount": 5,
+          "validCount": 5,
+          "mean": 12.8363,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.0875,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.4211,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.2122,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5298,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.8531,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.692,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.4729,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.7627,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.1505,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.2749,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.8969,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.2975,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.4976,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.2296,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.1669,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.4689,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.7097,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.5188,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.609,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.6051,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.3199,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.8375,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 13.3729,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 2,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.4641,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.3538,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.1361,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.0419,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.0037,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 11.85,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.4113,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.5731,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.6098,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.5903,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.2094,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 14.8689,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.9936,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.8574,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.5102,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.6852,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.6094,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 3,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 7.5049,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.9722,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.6423,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.6756,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 12.2056,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.7296,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.7186,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 3,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 11.9996,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.0102,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.5323,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.1167,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 11.4241,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.8549,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.7886,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.1898,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.0922,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.3639,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.7205,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.534,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 4,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.8723,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.3014,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.7394,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.7639,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 8.9023,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.796,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.8137,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.9715,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.1067,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.835,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.6537,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.5568,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 4,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 10.1928,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 4,
+          "mean": 9.878,
+          "coverage": 1.0
+        },
+        {
+          "weekday": 5,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.459,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.5306,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 3,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.0454,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.4963,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.1574,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.6986,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.6526,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.112,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.7911,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.0875,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.787,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.6706,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.3145,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.1509,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.288,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.5454,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.6508,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.787,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.6657,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.0329,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 11.0427,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.2741,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 5,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 14.2057,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 0,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.6741,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 1,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 14.2019,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 2,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.7046,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 3,
+          "expectedCount": 5,
+          "validCount": 3,
+          "mean": 14.1598,
+          "coverage": 0.6
+        },
+        {
+          "weekday": 6,
+          "hour": 4,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.7306,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 5,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 14.2998,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 6,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 14.5431,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 7,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.5837,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 8,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.745,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 9,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.4906,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 10,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 12.4028,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 11,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.1426,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 12,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.3217,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 13,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.4111,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 14,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.484,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 15,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 8.6213,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 16,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.0328,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 17,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 9.38,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 18,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 10.6889,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 19,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 13.1505,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 20,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 16.8065,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 21,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 17.3015,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 22,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 18.7346,
+          "coverage": 0.75
+        },
+        {
+          "weekday": 6,
+          "hour": 23,
+          "expectedCount": 4,
+          "validCount": 3,
+          "mean": 17.5741,
+          "coverage": 0.75
+        }
+      ]
+    }
+  ]
+}
