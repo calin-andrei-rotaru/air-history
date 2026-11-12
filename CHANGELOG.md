@@ -6,6 +6,21 @@
 - Desktop/mobile visual and interaction checks in an available browser.
 - AWS plan/apply after account and budget confirmation; runtime S3 publishing.
 
+## 2026-11-12 — Aer Iași v2
+
+- Replaced the single dashboard with a civic portal shell, Romanian navigation,
+  station search, page breadcrumbs and a shared attribution/sitemap footer.
+- Added a client-loaded Leaflet/OSM map with verified station coordinates,
+  a common historical date, pollutant filters, concentration legend and an
+  accessible station list that remains usable when map tiles fail.
+- Pre-generated station history routes, preserved the selected pollutant in
+  links and made unavailable-series fallback explicit at IS-3.
+- Reused daily charts, heatmaps, statistics and themes; made chart geometry
+  support one-day and short report intervals.
+- Added methodology, glossary, particulate factsheets and official resources.
+- Verified 11 frontend tests, TypeScript and static production export at the
+  first checkpoint. Browser visual/interaction checks remain unavailable.
+
 ## 2026-11-12 — First published snapshot
 
 ### Data pipeline

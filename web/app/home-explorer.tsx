@@ -1,0 +1,19 @@
+"use client";
+import dynamic from "next/dynamic";
+import Link from "next/link";
+import { useMemo, useState } from "react";
+import { dateLabel, number, pollutantLabel, type Snapshot } from "../lib/air";
+import { concentrationColor, concentrationScale, mapReadings, stateLabel } from "../lib/map-data";
+import { endDate, stationHref } from "../lib/navigation";
+const StationMap=dynamic(()=>import("./station-map"),{ssr:false,loading:()=> <div className="map-loading">Se încarcă harta. Lista stațiilor este disponibilă mai jos.</div>});
+
+export default function HomeExplorer({snapshot}:{snapshot:Snapshot}) {
+  const [pollutant,setPollutant]=useState("PM10");
+  const [date,setDate]=useState(endDate(snapshot));
+  const [selected,setSelected]=useState(snapshot.stations[0].id);
+  const readings=useMemo(()=>mapReadings(snapshot,pollutant,date),[snapshot,pollutant,date]);
+  const scale=useMemo(()=>concentrationScale(snapshot,pollutant),[snapshot,pollutant]);
+  const reading=readings.find(r=>r.station.id===selected)!;
+  const availableDates=snapshot.series[0].daily.map(d=>d.date);
+  return <section className="map-panel" aria-labelledby="map-title"><div className="map-title"><div><h2 id="map-title">Harta stațiilor din Iași</h2><p>Medie zilnică în snapshot · afișare istorică</p></div><span className="status-tag">µg/m³</span></div><div className="map-filters"><fieldset><legend>Poluant</legend><div className="pollutants">{["PM10","PM2.5"].map(p=><button key={p} aria-pressed={p===pollutant} onClick={()=>setPollutant(p)}>{pollutantLabel(p)}</button>)}</div></fieldset><label>Ziua de referință<select value={date} onChange={e=>setDate(e.target.value)}>{availableDates.map(d=><option key={d} value={d}>{dateLabel(d)} {d.slice(0,4)}</option>)}</select></label></div><StationMap readings={readings} selected={selected} onSelect={setSelected} scale={scale} /><div className="map-legend"><strong>Concentrație {pollutantLabel(pollutant)}</strong><div className="concentration-key"><span>{number(scale.min,0)}</span><i style={{background:`linear-gradient(90deg,${concentrationColor(scale.min,scale)},${concentrationColor(scale.max,scale)})`}} /><span>{number(scale.max,0)} µg/m³</span></div><span><i className="legend-dot insufficient" />Date insuficiente</span><span><i className="legend-dot unavailable" />Fără date / serie</span><p>Scară comună tuturor stațiilor pentru acest poluant, pe întreaga arhivă. Culorile nu reprezintă un indice AQI.</p></div><div className="station-selection" aria-labelledby="station-list-title"><h3 id="station-list-title">Alege o stație</h3><div className="station-list">{readings.map(r=><button key={r.station.id} aria-pressed={selected===r.station.id} aria-controls="station-card" onClick={()=>setSelected(r.station.id)}><strong>{r.station.name}</strong><span>{r.state==="published" ? `${number(r.day!.mean)} µg/m³` : stateLabel[r.state]}</span></button>)}</div><article className="selected-station" id="station-card"><div aria-live="polite"><div className="selected-station-heading"><div><span className="text-muted">Stația selectată · {reading.station.id}</span><h3>{reading.station.name}</h3></div><strong className="station-value">{number(reading.day?.mean ?? null)}<small> µg/m³</small></strong></div><p>{pollutantLabel(pollutant)} · {dateLabel(date)} {date.slice(0,4)} · {stateLabel[reading.state]}</p>{reading.day && <p>Acoperire: <strong>{number(reading.day.coverage*100)}%</strong> · {reading.day.validCount}/{reading.day.expectedCount} ore valide</p>}{!reading.hasCoordinates && <p>Coordonatele nu sunt disponibile; stația rămâne accesibilă în listă.</p>}{reading.state==="unavailable" && <p>{pollutantLabel(pollutant)} nu este disponibil la această stație. Istoricul va afișa seria disponibilă.</p>}</div><Link className="button" href={stationHref(selected,pollutant)}>Vezi istoricul stației {reading.station.name}</Link></article></div></section>;
+}
