@@ -122,3 +122,18 @@ Back/Forward real, descărcarea în browser, lipsa tile-urilor și tema memorat�
 Componentele și logica sunt implementate; nu declarăm aceste scenarii testate
 prin browser. Nu au fost necesare modificări ale pipeline-ului; testele Python
 locale nu sunt reluate pentru acest redesign. CI păstrează regresiile Python.
+
+## Rezultate de livrare
+
+- `npm test`: **19/19**, [ieșire salvată](evidence/portal-v2-tests.txt).
+- `npm run typecheck`: trecut.
+- `npm run build`: trecut, [ieșire salvată](evidence/portal-v2-build.txt).
+- Export: **9 rute**, **245 linkuri/asset-uri interne** existente,
+  [hash snapshot neschimbat](evidence/portal-v2-export.json).
+- [Preview v2](https://air-history-6qvy5zves-smasher421.vercel.app): **READY**,
+  cu protecția Vercel Authentication a proiectului. Cererea autorizată prin
+  `vercel curl /rapoarte/ --deployment <preview>` a returnat HTTP 200, HTML
+  românesc și navigația portalului. Acesta este un control HTTP, nu vizual.
+- [Dovezi structurate](evidence/portal-v2-deployment.json), cu limitările explicite.
+- Checkpoint-uri de implementare: `98cfe50` (carcasă/hartă/stații) și
+  `ae82779` (rapoarte/export/verificări/documentație).

@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-12",
+  "implementationCommit": "ae82779",
+  "project": "smasher421/air-history",
+  "preview": {
+    "url": "https://air-history-6qvy5zves-smasher421.vercel.app",
+    "deploymentId": "dpl_6fuZga24NwhheXbpueHcyCcZqqZM",
+    "state": "READY",
+    "protection": "Vercel Authentication",
+    "verification": "Authenticated Vercel CLI curl /rapoarte/ returned HTTP 200; Romanian HTML and navigation present"
+  },
+  "local": {
+    "node": "24.14.1",
+    "testsPassed": 19,
+    "typecheck": "passed",
+    "productionBuild": "passed",
+    "exportedProductRoutes": 9,
+    "internalLinksAndAssetsChecked": 245,
+    "snapshotSha256": "a7300f3f220725ad91a4d0bb7ebe66ea3b631b337ac47aca3a84d98e2611c963"
+  },
+  "browser": {
+    "executed": false,
+    "reason": "Computer Use returned no browsers or apps; native pipe unavailable",
+    "pending": ["1440px and 390px visual checks", "keyboard interaction", "Back/Forward in browser", "map tile failure", "CSV download in browser", "persisted theme across navigation"]
+  },
+  "pipelineChanged": false,
+  "cloudDataRefreshEnabled": false
+}
