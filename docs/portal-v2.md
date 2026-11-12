@@ -137,3 +137,16 @@ locale nu sunt reluate pentru acest redesign. CI păstrează regresiile Python.
 - [Dovezi structurate](evidence/portal-v2-deployment.json), cu limitările explicite.
 - Checkpoint-uri de implementare: `98cfe50` (carcasă/hartă/stații) și
   `ae82779` (rapoarte/export/verificări/documentație).
+- Producție: [Aer Iași](https://air-history-mu.vercel.app), deployment
+  `dpl_Gr8GJLQHmh4rgmBJg6QRRpfLWsND`, **READY**, din commit-ul `ac80fc1`.
+  Toate cele nouă rute verificate au HTTP 200, inclusiv linkuri directe cu
+  filtre. [Dovezi HTTP](evidence/portal-v2-production.json).
+- [CI pentru ac80fc1](https://github.com/smasher421/air-history/actions/runs/43288616146):
+  **success** pentru Web, Pipeline și Terraform. Rularea include cele 19 teste
+  frontend, regresiile Spark și verificarea exportului static.
+- Snapshotul din producția Git coincide byte cu byte cu fișierul din commit:
+  SHA-256 `98c2cd0efca83bb977d43c371cfcf6ff8a034711af4b5e811bec93eb5a01965e`.
+  Copia Windows folosită la build-ul local/preview are CRLF; Git normalizează
+  LF conform `.gitattributes`. Diferența de hash față de dovezile locale este
+  exclusiv terminatorul de linie, verificat și prin egalitatea obiectelor JSON.
+  Nicio măsurătoare sau metadată nu s-a schimbat în acest upgrade.

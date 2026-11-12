@@ -1,0 +1,67 @@
+{
+  "productionUrl": "https://air-history-mu.vercel.app",
+  "testedCommit": "ac80fc13da456d75909174ed559773653cace446",
+  "deploymentId": "dpl_Gr8GJLQHmh4rgmBJg6QRRpfLWsND",
+  "state": "READY",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/statii/",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/statii/RO0083A/?poluant=PM2.5",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/statii/RO0084A/",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/statii/RO0085A/?poluant=PM2.5",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/rapoarte/?statie=RO0085A&poluant=PM10&de_la=2026-10-25&pana_la=2026-10-25",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/metodologie/",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/poluanti/",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    },
+    {
+      "route": "/resurse/",
+      "status": 200,
+      "romanian": true,
+      "main": true
+    }
+  ],
+  "snapshotSha256": "98c2cd0efca83bb977d43c371cfcf6ff8a034711af4b5e811bec93eb5a01965e",
+  "snapshotMatchesGitBytes": true,
+  "snapshotMatchesWorkingCopyData": true,
+  "lineEndingNote": "Git LF normalization changes bytes from Windows CRLF working copy; all JSON data are identical.",
+  "browserVerification": false
+}
