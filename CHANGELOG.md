@@ -6,8 +6,10 @@
   GitHub name, `calin-andrei-rotaru`.
 - Prepared the pipeline for Databricks serverless compute: managed Delta tables
   instead of Delta files in a volume, no caching, and a bundle that creates the
-  schema, volume and job. Checked locally over Spark Connect; not run on Databricks.
-- A verified Databricks run and exported snapshot, once a workspace exists.
+  schema, volume and job. Verified on Free Edition, with output equal to the local run.
+- Fixed means that could change by 0.0001 between runs: values exactly on a rounding
+  edge depended on row order. Averages now use exact decimals.
+- Still open: a schedule and automatic publishing of the Databricks output.
 - Desktop/mobile visual and interaction checks in an available browser.
 - AWS plan/apply after account and budget confirmation; runtime S3 publishing.
 

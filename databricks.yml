@@ -3,7 +3,7 @@ bundle:
   name: air-history
 
 include:
-  - databricks/*.job.yml
+  - databricks/*.yml
 
 # Upload only what the job needs.
 sync:

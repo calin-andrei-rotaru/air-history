@@ -94,15 +94,17 @@ flowchart LR
 
 `pipeline/` conține ingestia și transformările; `web/`, interfața;
 `tests/`, regresiile pipeline-ului; `infra/`, configurația Terraform;
-`databricks/`, pregătirea jobului; `docs/evidence/`, rezultatele verificărilor.
+`databricks/`, jobul serverless; `docs/evidence/`, rezultatele verificărilor.
 
 ## Starea proiectului
 
 - **Disponibile:** demo Vercel, pipeline local, snapshot real și verificarea
   repetării unui batch fără schimbarea celor **37.870 de chei Silver** sau a rezultatelor Gold.
-- **Verificate local:** nouă teste pipeline, 19 teste frontend, tipuri,
+- **Verificate local:** zece teste pipeline, 19 teste frontend, tipuri,
   build de producție, formatare și validare Terraform. CI repetă verificările pe GitHub.
-- **În așteptare:** un workspace și o rulare Databricks; teste vizuale/de interacțiune
+- **Rulat pe Databricks** (Free Edition, serverless): tabele Delta și rezultate Gold
+  identice cu rularea locală. [Dovada rulării](docs/evidence/databricks-run.json).
+- **În așteptare:** programarea jobului Databricks; teste vizuale/de interacțiune
   desktop și mobil; plan/apply AWS după confirmarea contului și bugetului.
 
 Publicarea HTTP și verificările automate nu înlocuiesc testele vizuale în browser.
@@ -113,7 +115,7 @@ Nu există încă refresh programat sau citire S3 în aplicația publicată.
 - [Implementare, surse și configurare locală](docs/implementation.md)
 - [Interfață, accesibilitate și surse de inspirație](docs/design.md)
 - [Portal v2: rute, hartă, rapoarte și verificări](docs/portal-v2.md)
-- [Pregătirea rulării Databricks](databricks/README.md)
+- [Jobul Databricks și rezultatele rulării](databricks/README.md)
 - [Infrastructura S3 și pașii Terraform](infra/README.md)
 - [Changelog](CHANGELOG.md) și [ghid de contribuție](CONTRIBUTING.md)
 - [Dovezi de execuție](docs/evidence/) și [brief-ul inițial](docs/handover.md)

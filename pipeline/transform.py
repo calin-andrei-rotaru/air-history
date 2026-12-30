@@ -49,13 +49,15 @@ def gold(spark, observations, start, end):
     if series.groupBy("stationId", "Pollutant").count().where("count > 1").count():
         raise ValueError("Multiple sampling points/units for a station/pollutant; select a canonical series first")
     grid = series.crossJoin(calendar(spark, start, end))
-    hour_data = data.where("AggType = 'hour' AND endUtc = startUtc + INTERVAL 1 HOUR").select("Samplingpoint", "Pollutant", "startUtc", "isValid", "numericValue", "endUtc")
+    hour_data = data.where("AggType = 'hour' AND endUtc = startUtc + INTERVAL 1 HOUR").select("Samplingpoint", "Pollutant", "startUtc", "isValid", "endUtc", F.expr("try_cast(Value as decimal(28,18))").alias("exactValue"))
+    # Average exact decimals. Binary sums depend on row order, which can flip the last
+    # published digit when a mean sits exactly on a rounding edge.
     joined = grid.join(hour_data, ["Samplingpoint", "Pollutant", "startUtc"], "left")
     groups = ["stationId", "Pollutant", "Unit"]
 
     def aggregate(keys, suppress):
-        result = joined.groupBy(*groups, *keys).agg(F.count("startUtc").alias("expectedCount"), F.sum(F.when(F.col("isValid"), 1).otherwise(0)).alias("validCount"), F.avg(F.when(F.col("isValid"), F.col("numericValue"))).alias("mean"))
+        result = joined.groupBy(*groups, *keys).agg(F.count("startUtc").alias("expectedCount"), F.sum(F.when(F.col("isValid"), 1).otherwise(0)).alias("validCount"), F.avg(F.when(F.col("isValid"), F.col("exactValue"))).alias("mean"))
         enough = (F.col("validCount") >= F.col("expectedCount") * .75) if suppress else (F.col("validCount") > 0)
-        return result.withColumn("mean", F.when(enough, F.round("mean", 4))).withColumn("coverage", F.col("validCount") / F.col("expectedCount"))
+        return result.withColumn("mean", F.when(enough, F.round("mean", 4).cast("double"))).withColumn("coverage", F.col("validCount") / F.col("expectedCount"))
 
     return data, aggregate(["date"], True), aggregate(["weekday", "hour"], False)

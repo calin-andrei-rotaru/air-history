@@ -1,9 +1,16 @@
 # Databricks job
 
-**Not run on Databricks yet.** The code has been checked against Spark 4 through
-Spark Connect on a local machine, with a made-up batch: the results equal the
-local Spark 3.5 run. That check replaces Delta with Parquet, so Delta tables,
-volumes and the job itself are still unverified.
+**Verified on 30 December 2026** in a Free Edition workspace, on serverless compute.
+Two consecutive runs over 78,096 raw rows, half of them an exact replay of the other
+half, kept 39,048 Silver keys and gave the same Gold SHA-256 as the local Spark 3.5
+run. [Run evidence](../docs/evidence/databricks-run.json).
+
+The first two runs exposed a rounding problem: means that sit exactly on a rounding
+edge changed by 0.0001 between runs, because binary sums depend on row order. The
+pipeline now averages exact decimals, with a regression test.
+
+Not done: a schedule, automatic publishing to the website, and incremental loads.
+Every run recomputes all batches in the volume.
 
 `databricks.yml` in the repository root describes one serverless job, a schema
 and a managed volume. Silver and Gold become managed Delta tables in
@@ -45,5 +52,5 @@ databricks fs cp dbfs:/Volumes/workspace/air_history/files/snapshot.json artifac
 If your catalog is not called `workspace`, add `--var catalog=<name>` to the
 `bundle` commands and change the volume paths.
 
-After a verified run, save the job and run IDs, runtime, timestamps, profile and
+To record a new run, save the job and run IDs, runtime, timestamps, profile and
 the comparison with the local output under `docs/evidence/`. Never save tokens.

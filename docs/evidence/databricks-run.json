@@ -1,0 +1,112 @@
+{
+  "workspace": "Databricks Free Edition, serverless",
+  "job": "air-history (deployed as a bundle)",
+  "jobId": 695574842722316,
+  "runtime": "Databricks-Runtime/19.19.x-aarch64-photon-scala2.13",
+  "serverlessEnvironmentVersion": "4",
+  "window": {
+    "start": "2026-10-12",
+    "endExclusive": "2026-11-11"
+  },
+  "batch": {
+    "batchId": "20261230T162631257258Z",
+    "retrievedAt": "2026-12-30T16:26:31.257258+00:00",
+    "stationMetadata": {
+      "reusedFrom": "web/public/data/snapshot.json",
+      "snapshotBatchIds": [
+        "20261112T141421722030Z",
+        "20261112T141421722030Z-overlap-replay"
+      ],
+      "reason": "EEA metadata server returned 403 to this machine"
+    },
+    "files": [
+      {
+        "name": "SPO-RO0083A_00005_101.parquet",
+        "bytes": 201215,
+        "sha256": "be994fac8fb5a48a96bded2047701794813287cb339079a3a58773fad602454f",
+        "lastModified": "Mon, 23 Nov 2026 08:24:48 GMT"
+      },
+      {
+        "name": "SPO-RO0083A_06001_101.parquet",
+        "bytes": 198016,
+        "sha256": "f497fad01eff36e1f5ebe984d4901f5b39b16c6e4914458e6572fef3f101f251",
+        "lastModified": "Mon, 23 Nov 2026 08:24:52 GMT"
+      },
+      {
+        "name": "SPO-RO0084A_00005_101.parquet",
+        "bytes": 200175,
+        "sha256": "2a61393c9c4b847799c9aa748bb2abb987c8a21a1355e6a99a150ac99acbe115",
+        "lastModified": "Mon, 23 Nov 2026 08:24:53 GMT"
+      },
+      {
+        "name": "SPO-RO0084A_06001_101.parquet",
+        "bytes": 198872,
+        "sha256": "1e8afce255e429b3adbc1b0fd58f5b142435cdad0020b7720c4b84f434870857",
+        "lastModified": "Mon, 23 Nov 2026 08:24:57 GMT"
+      },
+      {
+        "name": "SPO-RO0085A_00005_101.parquet",
+        "bytes": 184762,
+        "sha256": "493f87ba7fbe2bfcc0700df1e5863c0b7c94f84a17b253887882538eb4fef493",
+        "lastModified": "Sun, 22 Nov 2026 10:41:08 GMT"
+      }
+    ]
+  },
+  "overlapReplay": "Runs 2-4 also read a copy of the batch under a second batch ID. The source was not fetched twice.",
+  "runs": [
+    {
+      "runId": 308800460732449,
+      "startedAt": "2026-12-30T16:34:27Z",
+      "seconds": 208,
+      "result": "SUCCESS",
+      "rawRows": 39048,
+      "silverKeys": 39048,
+      "goldSha256": "16c56c11496d3196bb8a7e159805f7d88dffbc7b0aab5bafe1e6c0e912bc82ff",
+      "averaging": "binary"
+    },
+    {
+      "runId": 101975645920778,
+      "startedAt": "2026-12-30T16:38:17Z",
+      "seconds": 173,
+      "result": "SUCCESS",
+      "rawRows": 78096,
+      "silverKeys": 39048,
+      "goldSha256": "a9e1537035444cafe1a6b689ebedc68a605cd9c04b555a5a3a91f420772d750a",
+      "averaging": "binary"
+    },
+    {
+      "runId": 480629997372718,
+      "startedAt": "2026-12-30T16:42:45Z",
+      "seconds": 192,
+      "result": "SUCCESS",
+      "rawRows": 78096,
+      "silverKeys": 39048,
+      "goldSha256": "2f53f59a16a2a26163d40da557bcb5a531321949a42db75ad17c40d12cea73c5",
+      "averaging": "exact decimal"
+    },
+    {
+      "runId": 401129677188103,
+      "startedAt": "2026-12-30T16:46:10Z",
+      "seconds": 170,
+      "result": "SUCCESS",
+      "rawRows": 78096,
+      "silverKeys": 39048,
+      "goldSha256": "2f53f59a16a2a26163d40da557bcb5a531321949a42db75ad17c40d12cea73c5",
+      "averaging": "exact decimal"
+    }
+  ],
+  "localRun": {
+    "spark": "3.5.3",
+    "rawRows": 39048,
+    "silverKeys": 39048,
+    "goldSha256": "2f53f59a16a2a26163d40da557bcb5a531321949a42db75ad17c40d12cea73c5",
+    "averaging": "exact decimal"
+  },
+  "tables": {
+    "workspace.air_history.silver": 39048,
+    "workspace.air_history.gold_daily": 150,
+    "workspace.air_history.gold_heatmap": 840
+  },
+  "finding": "Runs 1 and 2 differed from the local run by 0.0001 in 5 and 6 of 990 means. All 8 affected means lie exactly on a rounding edge, and binary sums depend on row order. Averages now use exact decimals.",
+  "publishedSnapshot": "Unchanged. It predates the fix and differs from these runs by 0.0001 in 8 of 990 means."
+}

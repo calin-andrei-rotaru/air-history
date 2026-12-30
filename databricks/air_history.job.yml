@@ -1,17 +1,4 @@
 resources:
-  schemas:
-    air_history:
-      catalog_name: ${var.catalog}
-      name: air_history
-      comment: Air quality in Iași, from EEA measurements
-
-  volumes:
-    files:
-      catalog_name: ${var.catalog}
-      schema_name: ${resources.schemas.air_history.name}
-      name: files
-      volume_type: MANAGED
-
   jobs:
     air_history:
       name: air-history
@@ -34,7 +21,7 @@ resources:
             python_file: ./job.py
             parameters:
               - --repo=${workspace.file_path}
-              - --volume=/Volumes/${var.catalog}/${resources.schemas.air_history.name}/${resources.volumes.files.name}
-              - --tables=${var.catalog}.${resources.schemas.air_history.name}
+              - --volume=/Volumes/${var.catalog}/${resources.schemas.air.name}/${resources.volumes.files.name}
+              - --tables=${var.catalog}.${resources.schemas.air.name}
               - --start={{job.parameters.start}}
               - --end={{job.parameters.end}}

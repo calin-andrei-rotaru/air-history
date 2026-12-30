@@ -143,7 +143,7 @@ flowchart LR
   their types. No third-party winutils/Hadoop DLLs were installed.
 - On Databricks, Silver and Gold are written as Unity Catalog managed Delta tables,
   because volumes cannot hold Delta tables, and caching is skipped because serverless
-  compute does not support it. **Delta writes have not been tested yet**.
+  compute does not support it. Both were verified in a workspace.
 - `databricks/job.py`, `databricks/air_history.job.yml`, `databricks.yml`: serverless
   job, schema and volume as a bundle. [Setup guide](../databricks/README.md).
 - `infra/`: private S3 bucket, public access block, encryption, versioning, TLS
@@ -179,9 +179,12 @@ claim that the source was fetched twice:
   [Format result](evidence/terraform-fmt.txt), [validation result](evidence/terraform-validate.txt).
   **Plan: not run. Apply: not run.** No AWS credentials, confirmed account or budget;
   no resources created or IAM policies attached.
-- **Databricks: not run.** The owner confirmed there is no workspace yet.
-  The job and setup guide are preparation, not run evidence. Terraform-managed
-  Databricks jobs are deferred until workspace support is verified.
+- **Databricks: verified** on 30 December 2026, on Free Edition serverless compute.
+  Two runs with an overlapping replay gave the same Silver key count and Gold SHA-256
+  as the local run. [Evidence](evidence/databricks-run.json). The job is manual, with
+  no schedule, and its output is not published to the website automatically.
+- Means are averaged as exact decimals. The published snapshot predates this and
+  differs by 0.0001 in 8 of its 990 means, all exactly on a rounding edge.
 
 Vercel project `smasher421/air-history` is connected to the GitHub repository,
 with root directory **`web/`** and **Node 24.x** selected for future builds.

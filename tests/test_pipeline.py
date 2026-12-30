@@ -86,3 +86,14 @@ def test_contract_rejects_corrupted_coverage():
     snapshot["series"][0]["daily"][0]["validCount"] = 100
     with pytest.raises(ValueError):
         validate(snapshot)
+
+
+def test_means_on_a_rounding_edge_do_not_depend_on_row_order(spark):
+    # The exact mean is 14.38245. Binary sums land on either side of it, depending on order.
+    values = ["10.1", "13.3", "15.7", "18.4298"] * 6
+    means = set()
+    for order in (values, sorted(values), sorted(values, reverse=True)):
+        source = frame(spark, [row(hour=h - 1, value=v) for h, v in enumerate(order)], SCHEMA)
+        _, daily, _ = gold(spark, silver(source), "2026-01-01", "2026-01-02")
+        means.add(records(daily)[0]["mean"])
+    assert means == {14.3825}
