@@ -141,7 +141,7 @@ locale nu sunt reluate pentru acest redesign. CI păstrează regresiile Python.
   `dpl_Gr8GJLQHmh4rgmBJg6QRRpfLWsND`, **READY**, din commit-ul `ac80fc1`.
   Toate cele nouă rute verificate au HTTP 200, inclusiv linkuri directe cu
   filtre. [Dovezi HTTP](evidence/portal-v2-production.json).
-- [CI pentru ac80fc1](https://github.com/smasher421/air-history/actions/runs/43288616146):
+- [CI pentru ac80fc1](https://github.com/calin-andrei-rotaru/air-history/actions/runs/43288616146):
   **success** pentru Web, Pipeline și Terraform. Rularea include cele 19 teste
   frontend, regresiile Spark și verificarea exportului static.
 - Snapshotul din producția Git coincide byte cu byte cu fișierul din commit:

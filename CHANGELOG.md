@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Repository links in the portal and documentation now use the owner's current
+  GitHub name, `calin-andrei-rotaru`.
 - A verified Databricks run and exported snapshot, once a workspace exists.
 - Desktop/mobile visual and interaction checks in an available browser.
 - AWS plan/apply after account and budget confirmation; runtime S3 publishing.

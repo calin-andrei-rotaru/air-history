@@ -7,7 +7,7 @@ Hartă interactivă, istoricul stațiilor și rapoarte CSV din măsurători real
 PM10 și PM2,5. Interfață în română, teme luminoasă/întunecată și un pipeline
 PySpark reproductibil care păstrează vizibile datele lipsă.
 
-[![CI](https://github.com/smasher421/air-history/actions/workflows/ci.yml/badge.svg)](https://github.com/smasher421/air-history/actions/workflows/ci.yml)
+[![CI](https://github.com/calin-andrei-rotaru/air-history/actions/workflows/ci.yml/badge.svg)](https://github.com/calin-andrei-rotaru/air-history/actions/workflows/ci.yml)
 [![Demo](https://img.shields.io/badge/Demo-Vercel-08776e)](https://air-history-mu.vercel.app)
 [![Date EEA](https://img.shields.io/badge/Date-EEA%20%C2%B7%20CC%20BY%204.0-2b6c9a)](NOTICE.md)
 
@@ -61,7 +61,7 @@ Necesită **Node.js 24**. Setul real de date este inclus în proiect; nu ai nevo
 de cont Databricks sau AWS pentru a deschide aplicația.
 
 ```sh
-git clone https://github.com/smasher421/air-history.git
+git clone https://github.com/calin-andrei-rotaru/air-history.git
 cd air-history/web
 npm ci
 npm run dev

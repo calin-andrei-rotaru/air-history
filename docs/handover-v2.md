@@ -8,7 +8,7 @@ Transformă dashboardul Aer Iași într-un portal de monitorizare în română, 
 
 ## Baza de lucru confirmată în GitHub
 
-- [Repo Air History](https://github.com/smasher421/air-history) și [demo Vercel](https://air-history-mu.vercel.app) indicat în README.
+- [Repo Air History](https://github.com/calin-andrei-rotaru/air-history) și [demo Vercel](https://air-history-mu.vercel.app) indicat în README.
 - `web/app/page.tsx` importă `web/public/data/snapshot.json` și randează `Dashboard` din `./dashboard`. `web/next.config.ts` folosește `output: "export"`. Node 24, Next.js, TypeScript.
 - README descrie trei stații, IS-1, IS-2 și IS-3, cu PM10 și PM2,5 în funcție de disponibilitate. Snapshotul provizoriu EEA E2a acoperă 12 octombrie–10 noiembrie 2026. IS-3 are numai PM10 în această selecție și șapte medii zilnice suprimate. Data efectivă din aplicație trebuie citită din snapshot.
 - Dashboardul are grafic zilnic, heatmap zi/oră, indicatori de acoperire, reper OMS opțional și teme lumină/întuneric/sistem. Extrage din implementare componentele și calculele reutilizabile. Verifică tipurile și validatoarele înainte să extinzi contractul.
