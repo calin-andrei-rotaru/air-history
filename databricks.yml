@@ -1,0 +1,21 @@
+# Serverless job for the Aer Iași pipeline. Setup and run steps: databricks/README.md
+bundle:
+  name: air-history
+
+include:
+  - databricks/*.job.yml
+
+# Upload only what the job needs.
+sync:
+  paths:
+    - pipeline
+    - databricks
+
+variables:
+  catalog:
+    description: Unity Catalog catalog. Free Edition workspaces come with "workspace".
+    default: workspace
+
+targets:
+  main:
+    default: true

@@ -70,9 +70,10 @@ def records(frame):
     return [r.asDict() for r in frame.collect()]
 
 
-def write_frame(frame, path, storage):
-    if storage == "delta":
-        frame.write.format("delta").mode("overwrite").option("overwriteSchema", "true").save(str(path))
+def write_frame(frame, path, tables=None):
+    if tables:
+        # Unity Catalog managed table. Databricks does not store Delta tables in volumes.
+        frame.write.format("delta").mode("overwrite").option("overwriteSchema", "true").saveAsTable(f"{tables}.{path.name}")
     else:
         # The demo fits in memory. Arrow handles local persistence on Windows
         # without untrusted third-party winutils/hadoop.dll binaries.
@@ -130,12 +131,15 @@ def validate(snapshot):
                 raise ValueError("Latest measurement lies outside the snapshot window")
 
 
-def run(raw, output, start, end, snapshot_path, storage="parquet"):
+def run(raw, output, start, end, snapshot_path, tables=None):
+    """tables: a Unity Catalog "catalog.schema" for Silver/Gold; None writes local Parquet."""
     files, manifests, stations, profiles = prepare_bronze(raw, output)
     spark = spark_session()
     try:
         bronze = spark.read.parquet(*files)
-        observations = silver(bronze).cache()
+        observations = silver(bronze)
+        if not os.environ.get("DATABRICKS_RUNTIME_VERSION"):
+            observations = observations.cache()  # Serverless compute does not support caching.
         data, daily, heatmap = gold(spark, observations, start, end)
         daily_rows = records(daily.orderBy("stationId", "Pollutant", "date"))
         heat_rows = records(heatmap.orderBy("stationId", "Pollutant", "weekday", "hour"))
@@ -151,9 +155,9 @@ def run(raw, output, start, end, snapshot_path, storage="parquet"):
         window_days = (datetime.fromisoformat(end) - datetime.fromisoformat(start)).days
         snapshot = {"schemaVersion": 1, "city": "Iași", "generatedAt": datetime.now(timezone.utc).isoformat(), "window": {"start": start, "endExclusive": end, "days": window_days, "timezone": "Europe/Bucharest"}, "source": {"name": "European Environment Agency", "url": SOURCE, "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "dataset": "E2a · provisional" if manifests[0]["query"]["dataset"] == 1 else "E1a · verified", "sourceTimezone": "+01:00", "attribution": "© European Environment Agency; measurements reported by Romania. Aggregated by Iași Air History.", "batchIds": [m["batchId"] for m in manifests]}, "latestMeasurement": max((s["latestMeasurement"] for s in series if s["latestMeasurement"]), default=None), "stations": [stations[k] for k in sorted({s["stationId"] for s in series})], "series": series}
         validate(snapshot)
-        write_frame(observations, output / "silver", storage)
-        write_frame(daily, output / "gold_daily", storage)
-        write_frame(heatmap, output / "gold_heatmap", storage)
+        write_frame(observations, output / "silver", tables)
+        write_frame(daily, output / "gold_daily", tables)
+        write_frame(heatmap, output / "gold_heatmap", tables)
         reasons = {str(r.get("rejectionReason")): r["count"] for r in records(data.groupBy("rejectionReason").count())}
         report = {"rawRows": sum(p["rows"] for p in profiles), "silverKeyCount": observations.count(), "windowRows": data.count(), "rejectionCountsInWindow": reasons, "files": profiles, "coverage": [{"stationId": s["stationId"], "pollutant": s["pollutant"], "validHours": sum(p["validCount"] for p in s["daily"]), "expectedHours": sum(p["expectedCount"] for p in s["daily"]), "publishedDays": sum(p["mean"] is not None for p in s["daily"])} for s in series]}
         output.mkdir(parents=True, exist_ok=True)
@@ -179,6 +183,5 @@ if __name__ == "__main__":
     p.add_argument("--start", required=True)
     p.add_argument("--end", required=True)
     p.add_argument("--snapshot", type=Path, default=Path("web/public/data/snapshot.json"))
-    p.add_argument("--storage", choices=["parquet", "delta"], default="parquet")
     a = p.parse_args()
-    run(a.raw, a.output, a.start, a.end, a.snapshot, a.storage)
+    run(a.raw, a.output, a.start, a.end, a.snapshot)

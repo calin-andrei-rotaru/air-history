@@ -141,9 +141,11 @@ flowchart LR
   A Windows JSON bridge avoids observed Python/JVM socket resets; local Silver
   Parquet stores its normalized timestamps as ISO strings. Original files retain
   their types. No third-party winutils/Hadoop DLLs were installed.
-- `--storage delta` uses native Spark Delta output in a configured runtime;
-  **local Delta writes have not been tested**.
-- `databricks/job.py`: parameterized notebook entry point. [Setup guide](../databricks/README.md).
+- On Databricks, Silver and Gold are written as Unity Catalog managed Delta tables,
+  because volumes cannot hold Delta tables, and caching is skipped because serverless
+  compute does not support it. **Delta writes have not been tested yet**.
+- `databricks/job.py`, `databricks/air_history.job.yml`, `databricks.yml`: serverless
+  job, schema and volume as a bundle. [Setup guide](../databricks/README.md).
 - `infra/`: private S3 bucket, public access block, encryption, versioning, TLS
   enforcement and separate prefix-scoped read/publish IAM policies. [Instructions](../infra/README.md).
 
@@ -178,7 +180,7 @@ claim that the source was fetched twice:
   **Plan: not run. Apply: not run.** No AWS credentials, confirmed account or budget;
   no resources created or IAM policies attached.
 - **Databricks: not run.** The owner confirmed there is no workspace yet.
-  The notebook/setup guide is preparation, not run evidence. Terraform-managed
+  The job and setup guide are preparation, not run evidence. Terraform-managed
   Databricks jobs are deferred until workspace support is verified.
 
 Vercel project `smasher421/air-history` is connected to the GitHub repository,

@@ -1,0 +1,40 @@
+resources:
+  schemas:
+    air_history:
+      catalog_name: ${var.catalog}
+      name: air_history
+      comment: Air quality in Iași, from EEA measurements
+
+  volumes:
+    files:
+      catalog_name: ${var.catalog}
+      schema_name: ${resources.schemas.air_history.name}
+      name: files
+      volume_type: MANAGED
+
+  jobs:
+    air_history:
+      name: air-history
+      performance_target: STANDARD
+      max_concurrent_runs: 1
+      parameters:
+        - name: start
+          default: "2026-10-12"
+        - name: end
+          default: "2026-11-11"
+      environments:
+        - environment_key: default
+          spec:
+            environment_version: "4"
+            dependencies: ["requests==2.32.3", "jsonschema==4.23.0", "tzdata==2025.2"]
+      tasks:
+        - task_key: medallion
+          environment_key: default
+          spark_python_task:
+            python_file: ./job.py
+            parameters:
+              - --repo=${workspace.file_path}
+              - --volume=/Volumes/${var.catalog}/${resources.schemas.air_history.name}/${resources.volumes.files.name}
+              - --tables=${var.catalog}.${resources.schemas.air_history.name}
+              - --start={{job.parameters.start}}
+              - --end={{job.parameters.end}}

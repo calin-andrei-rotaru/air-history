@@ -1,35 +1,49 @@
-# Databricks run preparation — not yet verified
+# Databricks job
 
-No workspace exists yet (confirmed by the owner). There is no job ID, run ID,
-or exported Databricks snapshot. This is a setup guide, not run evidence.
+**Not run on Databricks yet.** The code has been checked against Spark 4 through
+Spark Connect on a local machine, with a made-up batch: the results equal the
+local Spark 3.5 run. That check replaces Delta with Parquet, so Delta tables,
+volumes and the job itself are still unverified.
 
-Free Edition currently provides serverless compute and restricts outbound network
-access: [official limitations](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations).
-Run `pipeline.ingest` locally, not inside that workspace.
+`databricks.yml` in the repository root describes one serverless job, a schema
+and a managed volume. Silver and Gold become managed Delta tables in
+`workspace.air_history`: `silver`, `gold_daily` and `gold_heatmap`. The volume
+`files` keeps the original batches, Bronze Parquet, `profile.json` and
+`snapshot.json`.
 
-1. Create a workspace and a Unity Catalog managed volume supported by that
-   workspace, e.g. `/Volumes/workspace/default/air_history`. Confirm the actual
-   catalog/schema/volume names; do not assume this example exists.
-2. Import the repository into a workspace Git folder. Upload one entire local
-   `data/raw/<batchId>/` directory, including `manifest.json`, `urls.csv`,
-   `stations.json` and all five original Parquet files, under the volume's `raw/`.
-   Preserve folder names and checksums.
-3. Open `databricks/job.py` as a notebook. Install the non-runtime dependencies
-   listed at its top in a separate `%pip` cell and restart Python. Keep the
-   workspace's built-in PySpark/Delta. Local baseline is Python 3.11, Java 17,
-   Spark 3.5.3 and Delta 3.2.0; record actual workspace runtime compatibility.
-4. Create a serverless notebook job with the six path/date parameters shown in
-   the notebook, plus `repo_path`. Use volume paths for raw, processed and
-   snapshot outputs. This writes Silver/Gold as Delta using the same functions
-   tested locally. Bronze preparation retains raw checksums and emits Parquet
-   with source metadata in the volume. No external download is performed.
-5. Run once, then repeat with the overlapping batch. Download `snapshot.json`
-   and `profile.json` through the volume browser. Validate the downloaded JSON
-   with `pipeline.run.validate`; compare key counts and all daily/heatmap values
-   against the local output before copying it into `web/public/data/`.
-6. Save the exact job configuration, runtime, workspace URL, job ID, run IDs,
-   timestamps, task output, profile, snapshot hash and comparison results under
-   `docs/evidence/`. Never save tokens.
+[Free Edition](https://docs.databricks.com/aws/en/getting-started/free-edition-limitations)
+has serverless compute only and restricts outbound network access, so download
+the data on your own computer. It is never downloaded inside the job.
 
-Terraform-managed Databricks jobs are deferred until API/provider support and the
-working job configuration are verified in the actual workspace.
+## Run it
+
+Needs the [Databricks CLI](https://docs.databricks.com/dev-tools/cli/install) 1.0 or newer
+and a workspace. Sign in once:
+
+```sh
+databricks auth login --host https://<workspace>.cloud.databricks.com --profile air-history
+```
+
+Then, from the repository root:
+
+```sh
+# 1. Download a batch (see docs/implementation.md for the local Python setup)
+python -m pipeline.ingest --start 2026-10-12 --end 2026-11-11
+
+# 2. Create the schema, volume and job
+databricks bundle validate --strict --profile air-history
+databricks bundle deploy --profile air-history
+
+# 3. Upload the original files, keeping the batch folder
+databricks fs cp -r data/raw dbfs:/Volumes/workspace/air_history/files/raw --profile air-history
+
+# 4. Run, then fetch the results
+databricks bundle run air_history --profile air-history
+databricks fs cp dbfs:/Volumes/workspace/air_history/files/snapshot.json artifacts/snapshot.json --profile air-history
+```
+
+If your catalog is not called `workspace`, add `--var catalog=<name>` to the
+`bundle` commands and change the volume paths.
+
+After a verified run, save the job and run IDs, runtime, timestamps, profile and
+the comparison with the local output under `docs/evidence/`. Never save tokens.
